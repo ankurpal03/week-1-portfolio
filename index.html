@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ankur Pal | BCA Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="projects.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <a class="initials" href="#top" aria-label="Ankur Pal">AP</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about" aria-label="About me">
+      <div>
+        <h1>Ankur Pal</h1>
+        <p>I’m a final-year BCA student. I’m learning to build web
+          pages and edit videos. I use DaVinci Resolve for editing.
+          I made a short list of things to check before I save
+          a video.</p>
+        <section id="skills">
+          <h2>Skills</h2>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Basic JavaScript</li>
+            <li>Video editing</li>
+          </ul>
+        </section>
+      </div>
+      <figure>
+        <img src="surat.svg" width="480" height="230"
+             alt="Sketch of a cable bridge over the Tapi River">
+        <figcaption>Surat, Gujarat</figcaption>
+      </figure>
+    </section>
+
+    <section id="projects">
+      <h2>Small projects</h2>
+      <div class="cards">
+        <article>
+          <h3>Marks calculator</h3>
+          <label>My marks
+            <input id="marks" type="number" min="0" value="68" step="any">
+          </label>
+          <label>Total marks
+            <input id="total" type="number" min="0" value="80" step="any">
+          </label>
+          <output id="percent" for="marks total"></output>
+        </article>
+
+        <article>
+          <h3>Juice bill</h3>
+          <label>Flavour
+            <select id="juice">
+              <option value="30">Lime — ₹30</option>
+              <option value="40" selected>Watermelon — ₹40</option>
+              <option value="60">Orange — ₹60</option>
+            </select>
+          </label>
+          <label>Glasses
+            <input type="number" id="glasses" min="1" max="99" value="2">
+          </label>
+          <output id="bill" for="juice glasses"></output>
+        </article>
+
+        <article id="video">
+          <h3>Video checklist</h3>
+          <label><input type="checkbox"> Check the start and end</label>
+          <label><input type="checkbox"> Check the sound</label>
+          <label><input type="checkbox"> Check the subtitles</label>
+          <output id="progress"></output>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div>
+        <h2>Contact</h2>
+        <p>What else should I check in my video?</p>
+        <small>You can see your message here. This form does not send emails.</small>
+      </div>
+      <form method="post">
+        <label>Name
+          <input type="text" name="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label class="wide">Message
+          <textarea name="message" rows="3" required></textarea>
+        </label>
+        <button type="submit">Preview message</button>
+        <output class="wide" id="preview"></output>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <span>Ankur Pal</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
